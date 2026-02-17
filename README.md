@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mindful | Digital Wellbeing App
 
-## Getting Started
+A premium, modern application designed to help users reclaim their focus and prevent online addiction.
+This project is built with Next.js, React, and a custom CSS design system for a unique, high-end "Zen" aesthetic.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 🧘 Urge Surfing & Breathing
+- **Panic Button**: Immediate access to guided breathing exercises (4-7-8 technique) to combat scrolling urges.
+- **Visual Feedback**: Calming animations synced with breath cycles.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🎯 Deep Focus Mode
+- **Distraction Blocker**: A dedicated timer that helps you stay on task.
+- **Generative Soundscapes**: Real-time audio synthesis using the Web Audio API.
+    - **Binaural Beats**: Dual sine waves (200Hz/204Hz) generating Theta waves for deep focus.
+    - **Rain**: Pink noise approximation with dynamic filtering.
+    - **White Noise**: Smooth, non-looping static.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 📊 Progress Tracking
+- **Daily Goals**: Set and track your daily focus minutes.
+- **Visual Analytics**: Beautiful SVG ring charts showing real-time progress.
+- **Gamification**: Earn "Zen Points" for completing sessions and resisting urges.
+- **Streaks & Persistence**: All data is saved locally, ensuring you never lose your progress.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 💎 Monetization (Simulated)
+- **Pro Tier**: A "Freemium" model where advanced stats and unlimited app blocking require an upgrade.
+- **Paywall UI**: High-converting modal designs for premium features.
 
-## Learn More
+### 📱 PWA Support
+- **Installable**: Full Progressive Web App support with manifest and icons.
+- **Offline Ready**: Core features work without an internet connection.
+- **Mobile First**: Optimized touch targets and "safe area" layout for modern devices.
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Vanilla CSS with CSS Variables (Glassmorphism, Animations)
+- **Audio**: Web Audio API (No heavy assets, pure synthesis)
+- **State**: React Hooks + LocalStorage Persistence
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📦 Installation & Setup
 
-## Deploy on Vercel
+1.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3.  **Open the app**:
+    Navigate to [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📜 License
+
+MIT

@@ -1,0 +1,417 @@
+
+import { ReactNode } from "react";
+
+export const translations = {
+    en: {
+        // General
+        appName: "Mindful",
+        pro: "PRO",
+        zen: "Zen",
+
+        // Dashboard
+        heroTitle: <>Stay <span style={{ color: "var(--accent-primary)" }}>Focused.</span><br />Live <span style={{ color: "var(--accent-secondary)" }}>Real.</span></>,
+        heroSubtitle: (saved: string) => <>You&apos;ve saved <span style={{ color: "white", fontWeight: "bold" }}>{saved}</span> of doomscrolling this week. Keep up the momentum.</>,
+        dailyGoal: "Daily Goal",
+        todaysFocus: "Today's Focus",
+        deepFocus: "Deep Focus",
+        deepFocusDesc: "Block all distractions for 25 minutes.",
+        startSession: "Start Session",
+        urgeSurfing: "Urge Surfing",
+        urgeSurfingDesc: "Feeling the urge to scroll? Take a breath instead.",
+        takeBreath: "Take a Breath",
+        dailyQuests: "Daily Quests",
+        reels: "No Reels Morning",
+        book: "Read a Book",
+        walk: "Walk Outside",
+        complete: "Complete",
+        start: "Start",
+        inProgress: "In Progress",
+        streak: "Day Streak",
+        ofDay: "of the Day",
+        insight: "Insight",
+
+        // Config
+        configuration: "Configuration",
+        appData: "App & Data",
+        installApp: "Install App on Device",
+        resetProgress: "Reset Progress",
+        resetConfirm: "Reset all progress and data?",
+        dailyLimitGoal: "Daily Limit Goal",
+        perDay: "per day",
+        blockedApps: "Blocked Apps (Simulation)",
+
+        // Stats & Pro
+        weeklyInsights: "Weekly Insights",
+        unlockTrends: "Unlock Advanced Trends",
+        unlockDesc: "Get detailed breakdowns of your app usage habits, peak distraction times, and long-term improvements.",
+        upgrade: "Upgrade for $4.99",
+        proModalTitle: <>Mindful <span style={{ color: "#f59e0b" }}>Pro</span></>,
+        proModalDesc: "Unlock the full potential of your digital wellbeing.",
+        proFeatures: ["Unlimited App Blocking", "Advanced Weekly Analytics", "Cloud Sync & Backup", "Exclusive Focus Soundscapes"],
+        startTrial: "Start 7-Day Free Trial",
+        maybeLater: "Maybe Later",
+        achievements: "Achievements",
+        focusMaster: "Focus Master",
+        earlyBird: "Early Bird",
+        zenWarrior: "Zen Warrior",
+
+        // Focus Mode
+        stayWithUs: "Stay with us. The world can wait.",
+        pause: "Pause",
+        resume: "Resume",
+        exit: "Exit",
+        sessionComplete: "Session Complete!",
+        rain: "Rain",
+        forest: "Forest",
+        whiteNoise: "White Noise",
+        fire: "Cracking Fire",
+        ocean: "Ocean Waves",
+        goal: "Goal",
+        selectDuration: "Select Duration",
+        howAreYou: "How are you feeling?",
+        moodSaved: "Mood saved to journal",
+        moods: {
+            focus: "Focused",
+            calm: "Calm",
+            relaxed: "Relaxed",
+            tired: "Tired"
+        },
+
+        // Breathing
+        inhale: "Inhale",
+        hold: "Hold",
+        exhale: "Exhale",
+        breathingDesc: "Deep breaths calm the mind.",
+        close: "Close",
+
+        // Onboarding
+        welcome: <>Welcome to <br /><span style={{ color: "var(--accent-primary)" }}>Mindful</span></>,
+        welcomeDesc: "A safe space to reclaim your time from the digital noise.",
+        beginJourney: "Begin Journey",
+        commitment: "By continuing, you commit to a healthier digital life.",
+
+        // Language
+        language: "Language",
+        recentActivity: "Recent Activity",
+        min: "min",
+        supportCreator: "Support the Creator",
+        buyCoffee: "Buy me a coffee",
+        zenStore: "Zen Store",
+        recommended: "Recommended Tools",
+        affiliateDesc: "Curated tools to help you stay focused. (Affiliate)",
+
+        // Quotes
+        quotes: [
+            "The best way to capture moments is to pay attention.",
+            "In a world of noise, silence is a superpower.",
+            "Focus on being productive instead of busy.",
+            "Wherever you are, be all there.",
+            "Your attention is your most valuable asset."
+        ]
+    },
+    es: {
+        appName: "Mindful",
+        pro: "PRO",
+        zen: "Zen",
+
+        heroTitle: <>Mantente <span style={{ color: "var(--accent-primary)" }}>Enfocado.</span><br />Vive <span style={{ color: "var(--accent-secondary)" }}>Real.</span></>,
+        heroSubtitle: (saved: string) => <>Has ahorrado <span style={{ color: "white", fontWeight: "bold" }}>{saved}</span> de doomscrolling esta semana. Mantén el ritmo.</>,
+        dailyGoal: "Meta Diaria",
+        todaysFocus: "Enfoque de Hoy",
+        deepFocus: "Enfoque Profundo",
+        deepFocusDesc: "Bloquea distracciones por 25 minutos.",
+        startSession: "Iniciar Sesión",
+        urgeSurfing: "Surf de Urgencias",
+        urgeSurfingDesc: "¿Sientes ganas de scrollear? Respira mejor.",
+        takeBreath: "Respirar",
+        dailyQuests: "Misiones Diarias",
+        reels: "Mañana Sin Reels",
+        book: "Leer un Libro",
+        walk: "Caminar Afuera",
+        complete: "Completado",
+        start: "Comenzar",
+        inProgress: "En Curso",
+        streak: "Días Seguidos",
+        ofDay: "del Día",
+        insight: "Idea",
+
+        configuration: "Configuración",
+        appData: "App y Datos",
+        installApp: "Instalar App",
+        resetProgress: "Reiniciar Progreso",
+        resetConfirm: "¿Reiniciar todo el progreso y datos?",
+        dailyLimitGoal: "Meta Límite Diario",
+        perDay: "por día",
+        blockedApps: "Apps Bloqueadas (Simulación)",
+
+        weeklyInsights: "Insights Semanales",
+        unlockTrends: "Desbloquear Tendencias",
+        unlockDesc: "Obtén desgloses detallados de tus hábitos, horas pico de distracción y mejoras a largo plazo.",
+        upgrade: "Mejorar por $4.99",
+        proModalTitle: <>Mindful <span style={{ color: "#f59e0b" }}>Pro</span></>,
+        proModalDesc: "Desbloquea todo el potencial de tu bienestar digital.",
+        proFeatures: ["Bloqueo Ilimitado", "Analíticas Avanzadas", "Sincronización en la Nube", "Sonidos Exclusivos"],
+        startTrial: "Prueba Gratis 7 Días",
+        maybeLater: "Quizás Luego",
+        achievements: "Logros",
+        focusMaster: "Maestro del Enfoque",
+        earlyBird: "Madrugador",
+        zenWarrior: "Guerrero Zen",
+
+        stayWithUs: "Quédate con nosotros. El mundo puede esperar.",
+        pause: "Pausa",
+        resume: "Reanudar",
+        exit: "Salir",
+        sessionComplete: "¡Sesión Completada!",
+        rain: "Lluvia",
+        forest: "Bosque",
+        whiteNoise: "Ruido Blanco",
+        fire: "Fuego Caliente",
+        ocean: "Olas del Mar",
+        goal: "Meta",
+        selectDuration: "Seleccionar Duración",
+        howAreYou: "¿Cómo te sientes?",
+        moodSaved: "Estado de ánimo guardado",
+        moods: {
+            focus: "Enfocado",
+            calm: "Tranquilo",
+            relaxed: "Relajado",
+            tired: "Cansado"
+        },
+
+        inhale: "Inhala",
+        hold: "Sostén",
+        exhale: "Exhala",
+        breathingDesc: "La respiración profunda calma la mente.",
+        close: "Cerrar",
+
+        welcome: <>Bienvenido a <br /><span style={{ color: "var(--accent-primary)" }}>Mindful</span></>,
+        welcomeDesc: "Un espacio seguro para reclamar tu tiempo del ruido digital.",
+        beginJourney: "Comenzar Viaje",
+        commitment: "Al continuar, te comprometes a una vida digital más saludable.",
+
+        language: "Idioma",
+        recentActivity: "Actividad Reciente",
+        min: "min",
+        supportCreator: "Apoya al Creador",
+        buyCoffee: "Invítame a un café",
+        zenStore: "Tienda Zen",
+        recommended: "Herramientas Recomendadas",
+        affiliateDesc: "Herramientas seleccionadas para ayudarte. (Afiliado)",
+
+        quotes: [
+            "La mejor manera de capturar momentos es prestar atención.",
+            "En un mundo de ruido, el silencio es un superpoder.",
+            "Enfócate en ser productivo en lugar de estar ocupado.",
+            "Dondequiera que estés, está totalmente allí.",
+            "Tu atención es tu activo más valioso."
+        ]
+    },
+    fr: {
+        appName: "Mindful",
+        pro: "PRO",
+        zen: "Zen",
+
+        heroTitle: <>Restez <span style={{ color: "var(--accent-primary)" }}>Concentré.</span><br />Vivez <span style={{ color: "var(--accent-secondary)" }}>Vrai.</span></>,
+        heroSubtitle: (saved: string) => <>Vous avez économisé <span style={{ color: "white", fontWeight: "bold" }}>{saved}</span> de doomscrolling cette semaine. Continuez ainsi.</>,
+        dailyGoal: "Objectif Quotidien",
+        todaysFocus: "Concentration du Jour",
+        deepFocus: "Concentration Profonde",
+        deepFocusDesc: "Bloquez les distractions pendant 25 minutes.",
+        startSession: "Démarrer la Session",
+        urgeSurfing: "Surfer l'Envie",
+        urgeSurfingDesc: "Envie de scroller ? Respirez plutôt.",
+        takeBreath: "Prendre une Pause",
+        dailyQuests: "Quêtes Quotidiennes",
+        reels: "Matin Sans Reels",
+        book: "Lire un Livre",
+        walk: "Marcher Dehors",
+        complete: "Terminé",
+        start: "Démarrer",
+        inProgress: "En Cours",
+        streak: "Jours de Suite",
+        ofDay: "du Jour",
+        insight: "Conseil",
+
+        configuration: "Configuration",
+        appData: "App et Données",
+        installApp: "Installer l'App",
+        resetProgress: "Réinitialiser",
+        resetConfirm: "Réinitialiser tous les progrès ?",
+        dailyLimitGoal: "Limite Quotidienne",
+        perDay: "par jour",
+        blockedApps: "Apps Bloquées (Simulación)",
+
+        weeklyInsights: "Aperçus Hebdomadaires",
+        unlockTrends: "Débloquer Tendances",
+        unlockDesc: "Obtenez des détails sur vos habitudes, vos pics de distraction et vos améliorations à long terme.",
+        upgrade: "Mettre à niveau ($4.99)",
+        proModalTitle: <>Mindful <span style={{ color: "#f59e0b" }}>Pro</span></>,
+        proModalDesc: "Libérez tout le potentiel de votre bien-être numérique.",
+        proFeatures: ["Blocage Illimité", "Analytiques Avancées", "Sauvegarde Cloud", "Sons Exclusivos"],
+        startTrial: "Essai Gratuit 7 Jours",
+        maybeLater: "Peut-être Plus Tard",
+        achievements: "Succès",
+        focusMaster: "Maître du Focus",
+        earlyBird: "Lève-tôt",
+        zenWarrior: "Guerrier Zen",
+
+        stayWithUs: "Restez avec nous. Le monde peut attendre.",
+        pause: "Pause",
+        resume: "Reprendre",
+        exit: "Quitter",
+        sessionComplete: "Session Terminée !",
+        rain: "Pluie",
+        forest: "Forêt",
+        whiteNoise: "Bruit Blanc",
+        fire: "Feu de Bois",
+        ocean: "Vagues de l'Océan",
+        goal: "Objectif",
+        selectDuration: "Choisir Durée",
+        howAreYou: "Comment vous sentez-vous ?",
+        moodSaved: "Humeur enregistrée",
+        moods: {
+            focus: "Concentré",
+            calm: "Calme",
+            relaxed: "Relaxé",
+            tired: "Fatigué"
+        },
+
+        inhale: "Inspirez",
+        hold: "Retenez",
+        exhale: "Expirez",
+        breathingDesc: "La respiration profonde calme l'esprit.",
+        close: "Fermer",
+
+        welcome: <>Bienvenue sur <br /><span style={{ color: "var(--accent-primary)" }}>Mindful</span></>,
+        welcomeDesc: "Un espace sûr pour récupérer votre temps du bruit numérique.",
+        beginJourney: "Commencer le Voyage",
+        commitment: "En continuant, vous vous engagez pour une vie numérique plus saine.",
+
+        language: "Langue",
+        recentActivity: "Activité Récente",
+        min: "min",
+        supportCreator: "Soutenir le Créateur",
+        buyCoffee: "Offrez-moi un café",
+        zenStore: "Boutique Zen",
+        recommended: "Outils Recommandés",
+        affiliateDesc: "Outils sélectionnés pour vous aider. (Affilié)",
+
+        quotes: [
+            "La meilleure façon de capturer des moments est d'être attentif.",
+            "Dans un monde de bruit, le silence est un super-pouvoir.",
+            "Concentrez-vous sur la productivité plutôt que sur l'occupation.",
+            "Où que vous soyez, soyez-y totalement.",
+            "Votre attention est votre atout le plus précieux."
+        ]
+    },
+    hi: {
+        // General
+        appName: "Mindful",
+        pro: "PRO",
+        zen: "Zen",
+
+        // Dashboard
+        heroTitle: <><span style={{ color: "var(--accent-primary)" }}>एकाग्र</span> रहें।<br /><span style={{ color: "var(--accent-secondary)" }}>वास्तविकता</span> में जिएं।</>,
+        heroSubtitle: (saved: string) => <>आपने इस सप्ताह <span style={{ color: "white", fontWeight: "bold" }}>{saved}</span> का डूमस्क्रॉलिंग समय बचाया है। इस गति को बनाए रखें।</>,
+        dailyGoal: "दैनिक लक्ष्य",
+        todaysFocus: "आज का ध्यान",
+        deepFocus: "गहन एकाग्रता",
+        deepFocusDesc: "25 मिनट के लिए सभी बाधाओं को रोकें।",
+        startSession: "सत्र शुरू करें",
+        urgeSurfing: "इच्छा पर नियंत्रण",
+        urgeSurfingDesc: "स्क्रॉल करने की इच्छा हो रही है? इसके बजाय एक गहरी सांस लें।",
+        takeBreath: "सांस लें",
+        dailyQuests: "दैनिक लक्ष्य",
+        reels: "रील्स मुक्त सुबह",
+        book: "किताब पढ़ें",
+        walk: "बाहर टहलें",
+        complete: "पूर्ण",
+        start: "शुरू",
+        inProgress: "जारी है",
+        streak: "दिनों का सिलसिला",
+        ofDay: "आज का",
+        insight: "विचार",
+
+        // Config
+        configuration: "विन्यास",
+        appData: "ऐप और डेटा",
+        installApp: "डिवाइस पर ऐप इंस्टॉल करें",
+        resetProgress: "प्रगति रीसेट करें",
+        resetConfirm: "क्या आप सभी प्रगति और डेटा रीसेट करना चाहते हैं?",
+        dailyLimitGoal: "दैनिक सीमा लक्ष्य",
+        perDay: "प्रति दिन",
+        blockedApps: "अवरुद्ध ऐप (सिमुलेशन)",
+
+        // Stats & Pro
+        weeklyInsights: "साप्ताहिक अंतर्दृष्टि",
+        unlockTrends: "उन्नत रुझान अनलॉक करें",
+        unlockDesc: "अपनी ऐप उपयोग की आदतों, ध्यान भटकने के समय और दीर्घकालिक सुधारों का विवरण प्राप्त करें।",
+        upgrade: "₹399 में अपग्रेड करें",
+        proModalTitle: <>Mindful <span style={{ color: "#f59e0b" }}>Pro</span></>,
+        proModalDesc: "अपनी डिजिटल भलाई की पूरी क्षमता को अनलॉक करें।",
+        proFeatures: ["असीमित ऐप ब्लॉकिंग", "उन्नत साप्ताहिक विश्लेषण", "क्लाउड सिंक और बैकअप", "विशेष फोकस साउंडस्केप"],
+        startTrial: "7-दिवसीय नि: शुल्क परीक्षण शुरू करें",
+        maybeLater: "बाद में",
+        achievements: "उपलब्धियां",
+        focusMaster: "एकाग्रता विशेषज्ञ",
+        earlyBird: "सवेरे उठने वाला",
+        zenWarrior: "ज़ेन योद्धा",
+
+        // Focus Mode
+        stayWithUs: "हमारे साथ बने रहें। दुनिया इंतज़ार कर सकती है।",
+        pause: "रुकें",
+        resume: "जारी रखें",
+        exit: "बाहर निकलें",
+        sessionComplete: "सत्र पूर्ण हुआ!",
+        rain: "बारिश",
+        forest: "जंगल",
+        whiteNoise: "व्हाइट नॉइज़",
+        fire: "चटकती आग",
+        ocean: "समुद्र की लहरें",
+        goal: "लक्ष्य",
+        selectDuration: "समय चुनें",
+        howAreYou: "आप कैसा महसूस कर रहे हैं?",
+        moodSaved: "मनोदशा सुरक्षित",
+        moods: {
+            focus: "एकाग्र",
+            calm: "शांत",
+            relaxed: "निश्चिंत",
+            tired: "थका हुआ"
+        },
+
+        // Breathing
+        inhale: "सांस लें",
+        hold: "रुकें",
+        exhale: "सांस छोड़ें",
+        breathingDesc: "गहरी सांसें मन को शांत करती हैं।",
+        close: "बंद करें",
+
+        // Onboarding
+        welcome: <><span style={{ color: "var(--accent-primary)" }}>Mindful</span> में आपका स्वागत है</>,
+        welcomeDesc: "डिजिटल शोर से अपना समय वापस पाने के लिए एक सुरक्षित स्थान।",
+        beginJourney: "यात्रा शुरू करें",
+        commitment: "जारी रखकर, आप एक स्वस्थ डिजिटल जीवन के लिए प्रतिबद्ध होते हैं।",
+
+        // Language
+        language: "भाषा",
+        recentActivity: "हाल की गतिविधि",
+        min: "Minute",
+        supportCreator: "कोशिश और समर्थन",
+        buyCoffee: "मुझे कॉफी पिलाएं",
+        zenStore: "ज़ेन स्टोर",
+        recommended: "अनुशंसित उपकरण",
+        affiliateDesc: "एकाग्र रहने में आपकी मदद करने के लिए चयनित उपकरण। (एफिलिएट)",
+
+        // Quotes
+        quotes: [
+            "पलों को कैद करने का सबसे अच्छा तरीका ध्यान देना है।",
+            "शोर की दुनिया में, चुप्पी एक महाशक्ति है।",
+            "व्यस्त रहने के बजाय उत्पादक होने पर ध्यान दें।",
+            "आप जहां भी हों, पूरी तरह वहीं रहें।",
+            "आपका ध्यान आपकी सबसे मूल्यवान संपत्ति है।"
+        ]
+    }
+};
+
+export type Language = "en" | "es" | "fr" | "hi";
